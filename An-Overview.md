@@ -18,9 +18,9 @@ Data-binding is an automatic way of updating the view whenever the model changes
 ## Controller
 Controllers are a fact of life we need to live with by now. We, here at **`nothing`**<sup>.js</sup> tend to like micro-controllers, which despite their sometimes bad name are doing a good job of keeping things simple when simple suffice. This is also driven by our dislike of everything too frameworky and the fact that we're not using controllers per se. Or micro-controllers.
 
-Another aspect we pride ourselves with is the introduction of new terminology and requiring the developers to expose themselves (by keeping a wide open mind) to new ways of thinking about the world. Our extensive experience with design patterns has taught us that an old pattern by any other name can be way more exciting so we're working hard to find those new awesome designations and ways to change things that are now too outdated and not awesome enough.
-
-The last bit of trivia also works well with our release strategy, our reading of mass psychology strengthening our existing belief that developers love surprises, that they secretly crave for them to happen, big and small.
+> Another aspect we pride ourselves with is the introduction of new terminology and requiring the developers to expose themselves (by keeping a wide open mind) to new ways of thinking about the world. Our extensive experience with design patterns has taught us that an old pattern by any other name can be way more exciting so we're working hard to find those new awesome designations and ways to change things that are now too outdated and not awesome enough.
+>
+> The last bit of trivia also works well with our release strategy, our reading of mass psychology strengthening our existing belief that developers love surprises, that they secretly crave for them to happen, big and small.
 
 ## Plain JavaScript
 
