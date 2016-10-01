@@ -1,6 +1,7 @@
-![nothing.js](https://github.com/mostlyjs/nothing.js/raw/master/images/nothing.png)
+![**`nothing`**<sup>.js</sup>](https://github.com/mostlyjs/nothing.js/raw/master/images/nothing-sm.png) | Welcome to the **`nothing`**<sup>.js</sup> wiki!
+--- | --- | ---
 
-Welcome to the **`nothing`**<sup>.js</sup> wiki!
+
 
 # Why **`nothing`**<sup>.js</sup>?
 
