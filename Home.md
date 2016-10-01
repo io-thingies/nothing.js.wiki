@@ -17,7 +17,7 @@ We started by looking at the global market share of mobile apps and web applicat
 
 But what if - we thought - one could consolidate this space and allow these apps to do the same thing but better and easier? So we decided to create **`nothing`**<sup>.js</sup> and design it from the ground up with the future in mind.
 
-**`nothing`**<sup>.js</sup> lets you do the things you're used to do better by reusing your own, hard achieved expertise. So if, lets say you want add your unique contribution to humanity ? Make a dent, succeed where troves of other have failed? Great. Now - you can. Start by using **`nothing`**<sup>.js</sup> to push your worries away. Worry free - check! You can focus on what's really important.
+**`nothing`**<sup>.js</sup> lets you do the things you're used to do better by reusing your own, hard achieved expertise. So what if, lets say you want add your unique contribution to humanity ? Make a dent, succeed where troves of other have failed? Great. Now - you can. Start by using **`nothing`**<sup>.js</sup> to push your worries away. Worry free - check! You can finally focus on what's really important.
 
 We encourage you to give it a try. Let us know what you think.
 
