@@ -16,7 +16,7 @@ No. And we stand by it. **`nothing`**<sup>.js</sup> is impervious to any such at
 **`nothing`**<sup>.js</sup> was designed to be compatible with other security measures like Content Security Policy (CSP), HTTPS (SSL/TLS) and server-side authentication and authorization that greatly reduce the possible attack vectors and we highly recommend their use.
 
 ### What's **`nothing`**<sup>.js</sup>'s performance like?
-The startup time heavily depends on your network connection, state of the cache, browser used and available hardware, but while typically others measure their bootstrap time in tens or hundreds of milliseconds, ours is somewhere in the neighbourhood of theoretical zero (depending on how fast or slow you think it is ;) ). But other than that it should be extremely fast.
+The startup time heavily depends on your network connection, state of the cache, browser used and available hardware, but while typically others measure their bootstrap time in tens or hundreds of milliseconds, ours is somewhere in the neighbourhood of theoretical zero (depending on [how fast or slow you think](https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow) it is ,) ). But other than that it should be extremely fast.
 
 ### Where's the **`nothing`**<sup>.js</sup> file ?
 The original file, while somewhat empty, was not totally empty of connotations or metadata footprint. So, after some mind-melting this summer we have decided to go meta and remove the file. It now materializes for a second in your mind alone, as abstractions should. Then gone. Less is more at its best. Unless you're hanging with the wrong crowd.
