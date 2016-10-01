@@ -1,3 +1,4 @@
+<img src="https://github.com/mostlyjs/nothing.js/raw/master/images/nothing.png" align="right"  alt="nothing.js" />
 # The anatomy of an idea 
 (to be read in a Louie C.K. voice - since that can do justice to the most uninteresting stuff..)
 
