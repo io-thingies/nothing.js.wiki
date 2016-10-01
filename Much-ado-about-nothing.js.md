@@ -1,3 +1,5 @@
+<img src="https://github.com/mostlyjs/nothing.js/raw/master/images/nothing-sm.png" align="right"  alt="nothing.js" />
+
 # The Basics
 
 We're looking here at some of the questions that started our journey that lead to nothing and the observations we have made so far.
