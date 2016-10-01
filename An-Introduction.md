@@ -1,8 +1,8 @@
-Welcome to the nothing.js wiki!
+Welcome to the **`nothing`**.js wiki!
 
 > "nothing does it better!"
 
-# Why nothing.js?
+# Why **`nothing`**.js?
 
 There are moments in history when certain ideas start to form, and which eventually will take the world by storm. At first it's nothing more than a simple emotion - curiosity, excitement, hope, desire, love, despair, hope again, letdown, anger - but sometimes this emotion has the potential to develop into a powerful idea, slowly but stalwartly stalking you into surrender.
 
@@ -12,3 +12,12 @@ But perhaps we were ahead of our time. In 2015 we found ourselves again facing t
 
 We recognized that if we were to tackle this problem the approach would have to be bold. But modern marketing nowadays requires that regardless.
 
+What is **`nothing`**.js ?
+
+We started by looking at the global market share of mobile apps and web applications - driven by powerful ideas that aim to achieve their scripted potential in an lean fashion. It is an industry so big it escapes categorization, though most of us would feel right to perceive it as emergent.
+
+But what if - we thought - one could consolidate this space and allow these apps to do the same thing but better and easier? So we decided to create **`nothing`**.js and design it from the ground up with the future in mind.
+
+**`nothing`**.js lets you do the things you're used to do better by reusing your own, hard achieved expertise. So if, lets say you want add your unique contribution to humanity ? Make a dent, succeed where troves of other have failed? Great. Now - you can. Start by using **`nothing`**.js to push your worries away. Worry free - check! You can focus on what's really important.
+
+We encourage you to give it a try. Let us know what you think.
