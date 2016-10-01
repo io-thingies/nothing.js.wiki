@@ -16,7 +16,7 @@ No. And we stand by it. **`nothing`**<sup>.js</sup> is impervious to any such at
 The startup time heavily depends on your network connection, state of the cache, browser used and available hardware, but while typically others measure their bootstrap time in tens or hundreds of milliseconds, ours is somewhere in the neighbourhood of theoretical zero (depending on how fast or slow you think it is ;) ). But other than that it should be extremely fast.
 
 ### Where's the **`nothing`**<sup>.js</sup> file ?
-The original file, while somewhat empty, was not totally empty of connotations or metadata footprint. So, after some mind-melting this summer we have decided to go meta and remove the file. It now materializes for a second in your mind alone, as abstractions should. The gone. Less is more at its best. Unless you're hanging with the wrong crowd.
+The original file, while somewhat empty, was not totally empty of connotations or metadata footprint. So, after some mind-melting this summer we have decided to go meta and remove the file. It now materializes for a second in your mind alone, as abstractions should. Then gone. Less is more at its best. Unless you're hanging with the wrong crowd.
 
 ### what's next in this sequence? 17, 19, 24, 26, 29, ?
 A number ?
@@ -29,7 +29,7 @@ Yes and no. We'd rather prefer the term Marketing if no other option is availabl
 
 "If a tree falls in a forest and no one is around to hear it, does it make a sound?"
 
-We think we know. And we want you to be prepared to hear it, until you can hear each tree that falls in your head. Not just the ones you can imagine! But all!
+We think we know. And we want you to be prepared to hear it, to the point where you can hear each single tree that falls in your head. And not just the ones you can imagine! All.
 
 We're curious and eager to understand these problems and think about how to solve them and we're looking for like-minded people that are curious too. A club of sorts, for ideas. We also think it might be closer to the truth to say we're just expressing ourselves freely and uninhibited.
 
