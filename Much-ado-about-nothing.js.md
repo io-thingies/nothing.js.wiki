@@ -17,4 +17,4 @@ The second answer is pretty full of itself, and expands on the concept of object
 
 But to understand what an object really is, we need to try something different and ask ourselves: **what is not an object?** Obviously everything is an object according to the second definition, so lets focus on the first one first.
 
-<img align="..." src="..." alt="...">
+<img src="https://github.com/mostlyjs/nothing.js/raw/master/images/avocadoFeta.png" width="480" align="right"  alt="" />
