@@ -23,6 +23,6 @@ We know well that programs should not try to mimic the world but at the same tim
 
 Hopefully you can now cross **`nothing`**<sup>.js</sup> off from our imaginary list. Congrats on having started a more productive life! Because if there's one thing you can't get back it's time! Remember that for a moment. And if living in a post-modern world taught us anything is that time is for all practical reasons more than enough.
 
-And that why our money is on **`nothing`**<sup>.js</sup>. We feel we can't go wrong with it. Yes, history might show us wrong - if we're lucky. But that's exciting. You don't get to meet history every day.
+And that's why our money is on **`nothing`**<sup>.js</sup>. We feel we can't go wrong with it. Yes, history might show us wrong - if we're lucky. But that's exciting. You don't get to meet history every day.
 
 With that being said, is there a topic we did not address today ? Many. But this is just a beginning. Stay tuned.
