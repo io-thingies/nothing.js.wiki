@@ -1,4 +1,4 @@
-![nothing.js](https://github.com/mostlyjs/nothing.js/raw/master/nothing.png)
+![nothing.js](https://github.com/mostlyjs/nothing.js/raw/master/images/nothing.png)
 
 Welcome to the **`nothing`**<sup>.js</sup> wiki!
 
