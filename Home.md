@@ -1,6 +1,6 @@
-Welcome to the **`nothing`**<sup>.js</sup> wiki!
+![nothing.js](https://github.com/mostlyjs/nothing.js/raw/master/nothing.png)
 
-> "nothing does it better!"
+Welcome to the **`nothing`**<sup>.js</sup> wiki!
 
 # Why **`nothing`**<sup>.js</sup>?
 
