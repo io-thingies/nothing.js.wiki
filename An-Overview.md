@@ -1,4 +1,5 @@
-<img src="https://github.com/mostlyjs/nothing.js/raw/master/images/nothing.png" align="right"  alt="nothing.js" />
+<img src="https://github.com/mostlyjs/nothing.js/raw/master/images/nothing-sm.png" align="right"  alt="nothing.js" />
+
 # x10-sibility & beyond
 
 We think of **`nothing`**<sup>.js</sup> as a toolset for building the framework that is best suited to your application development and we believe it is aptly positioned to deliver on its promise.
