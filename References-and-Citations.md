@@ -1,3 +1,5 @@
+<img src="https://github.com/mostlyjs/nothing.js/raw/master/images/nothing-sm.png" align="right"  alt="nothing.js" />
+
 No work is done in void, no creation ex nihilo. We all build on the shoulders of our ancestors.
 
 Here's a list of works that influenced the creation of this project:
