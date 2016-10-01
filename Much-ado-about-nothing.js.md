@@ -19,7 +19,8 @@ The second answer is pretty full of itself, and expands on the concept of object
 
 But to understand what an object really is, we need to try something different and ask ourselves: **what is not an object?** Obviously everything is an object according to the second definition, so lets focus on the first one first.
 
-<img src="https://github.com/mostlyjs/nothing.js/raw/master/images/wellBeing.png" align="right"  alt="" />
+<img src="https://github.com/mostlyjs/nothing.js/raw/master/images/wellBeing.png" width="240" align="right"  alt="" />
+
 Lets take the example of the book in front of me (shown in an image to the right). This is a beautiful, but heavy book. According to our first definition this book is an object. Good.
 
 But when it comes to talk about "Well being" as a book it's probably safe to agree we're using an abstraction to classify actual book objects of this type that exist in libraries and people's houses. And not only that but any book from my shelf I can think of right now is arguably still an abstraction even if it might serve a group of 1, since 1 might possibly not be the actual number of objects under the abstraction I'm thinking of. Zero tends to happen quite often lately, simply because my memory is not what it used to be. But the fact that we will press on and call something we don't experience at present time an object, but based on the memory of a real perception we had in the past, serves to show how confusing the whole thing can be.
