@@ -1,5 +1,6 @@
 <img src="https://github.com/mostlyjs/nothing.js/raw/master/images/nothing-sm.png" align="right"  alt="nothing.js" />
 
+
 ### Is **`nothing`**<sup>.js</sup> a library, framework, plugin or a browser extension?
 **`nothing`**<sup>.js</sup> is none of the above. It somewhat fits the definition of a framework, even though it's much more lightweight than a typical framework and that's why many confuse it with a library. **`nothing`**<sup>.js</sup> is 100% JavaScript ready, can be used both client and server-side and is compatible with both desktop and mobile browsers. And while it's definitely not a plugin or some other native browser extension it can be used in either of those.
 
