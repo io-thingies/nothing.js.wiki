@@ -30,3 +30,5 @@ With that in mind, we strongly believe **`nothing`**<sup>.js</sup> is here to st
 [Hey, I want to know more about **`nothing`**<sup>.js</sup>](https://github.com/nothingjs/nothing.js/wiki/An-Overview)
 
 [Meet the team](https://github.com/mostlyjs/nothing.js/wiki/Meet-the-team)
+
+[Frequently Asked Questions](https://github.com/mostlyjs/nothing.js/wiki/Frequently-Asked-Questions)
