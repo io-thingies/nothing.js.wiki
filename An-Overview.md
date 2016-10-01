@@ -32,7 +32,7 @@ Over the years we had our share of pain fighting the wide-advocating view of an 
 # Test driven philosophy
 **`nothing`**<sup>.js</sup> was designed from ground up to be testable. It strongly encourages the separation of concerns as long as the concerns don't become too separated.
 
-While our approach is not fully TDD compliant, it's as close we can get to it. **`nothing`**<sup>.js</sup> has been fully tested and we have 100% coverage through unit and functional tests. And once we've included **`nothing`**<sup>.js</sup> and run the tests everything was green again. Time to party!
+While our approach is not fully TDD compliant, it's as close we can get to it. **`nothing`**<sup>.js</sup> has been continuously tested and we have 100% mental coverage through unit and functional tests. And once we've actually included **`nothing`**<sup>.js</sup> and re-ran the tests, everything was green again. Time to party!
 
 # **`nothing`**<sup>.js</sup> is injectable!
 As we have noted above nothing relies on a fully componentized approach to writing software. And not only your applications are composed out of basic blocks of code but the tests themselves follow the same path. This means that not only your application can be reshaped to fit new requirements but the tests can easily updated as nothing is stirring you away from the unmaintainable mess of the design-as-usual approaches. All components and tests support Dependency injection, a core feature of nothing, which means that anything which does not fit your needs can easily be replaced. Your hat for example!
