@@ -28,3 +28,4 @@ Everyone can get passionate about their ideas and work their asses off to convin
 
 With that in mind, we strongly believe **`nothing`**<sup>.js</sup> is here to stay. But at the same time we're pragmatic - if it goes somewhere then we'll be ready to shift our focus to bigger dreams, to greener pastures. Perhaps one day we'll be getting our act together and start working on **_something_**.
 
+[Hey, I want to know more about **`nothing`**<sup>.js</sup>](https://github.com/nothingjs/nothing.js/wiki/An-Overview)
