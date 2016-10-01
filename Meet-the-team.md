@@ -1,3 +1,5 @@
+<img src="https://github.com/mostlyjs/nothing.js/raw/master/images/nothing-sm.png" align="right"  alt="nothing.js" />
+
 Our two co-founders:
 
 <img src="https://pixabay.com/static/uploads/photo/2014/03/12/17/43/boys-286151_960_720.jpg" width="640">
