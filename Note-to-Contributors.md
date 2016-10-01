@@ -7,4 +7,6 @@ We're in the process of forming a **`nothing`**<sup>.js</sup> Wide-open Task For
 	
 > **`nothing`**<sup>.js</sup> special!
 There were and still are many who say **`nothing`**<sup>.js</sup> is impossible to achieve. We'd like to think otherwise.
-If you think you're one of us we ask you to join the team. Or even surprise your whole team by registering them as well! Together we can make **`nothing`**<sup>.js</sup> better! You may note there's no registration yet - it's one of the things we need help with..
+If you think you're one of us we ask you to join the team. Or even surprise your whole team by registering them as well! Together we can make **`nothing`**<sup>.js</sup> better!
+>
+> You may note there's no registration yet - it's one of the things we need help with..
