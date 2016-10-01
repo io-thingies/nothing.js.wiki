@@ -1,3 +1,5 @@
+<img src="https://github.com/mostlyjs/nothing.js/raw/master/images/nothing-sm.png" align="right"  alt="nothing.js" />
+
 ## How can I contribute to this project?
 
 We're naturally inclined to be including of everyone, but in order to maintain the essence and consistency of our project we need to ensure people do not start contributing anything, which I think we all agree would be counter-intuitive.
