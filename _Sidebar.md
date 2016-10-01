@@ -1,4 +1,4 @@
-## Quotes from our customers
+## Quotes from our excited customers
 
 ### "**`nothing`**<sup>.js</sup> is original!"
 > "I got **`nothing`**<sup>.js</sup>! really is just amazing.. these guys are really challenging our perceptions about what effecting change can be if you put your mind to it! they are pretty kickass ...srsly give it a look. Thanks to everyone involved!"
