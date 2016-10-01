@@ -10,13 +10,16 @@ Code. Javascript.
 ### Do I need to worry about security holes in **`nothing`**<sup>.js</sup> ?
 No. And we stand by it. nothing is impervious to any such attacks. Its design automatically ignores the basic security holes, including cross-site scripting and HTML injection attacks. But your code shouldn't.
 
-### **`nothing`**<sup>.js</sup> was designed to be compatible with other security measures like Content Security Policy (CSP), HTTPS (SSL/TLS) and server-side authentication and authorization that greatly reduce the possible attack vectors and we highly recommend their use.
+**`nothing`**<sup>.js</sup> was designed to be compatible with other security measures like Content Security Policy (CSP), HTTPS (SSL/TLS) and server-side authentication and authorization that greatly reduce the possible attack vectors and we highly recommend their use.
 
 ### What's **`nothing`**<sup>.js</sup>'s performance like?
 The startup time heavily depends on your network connection, state of the cache, browser used and available hardware, but typically we measure bootstrap time in tens or hundreds of milliseconds. But other than that it should be extremely fast.
 
 ### Where's the **`nothing`**<sup>.js</sup> file ?
 The original file, while somewhat empty, was not totally empty of connotations or metadata footprint. So, after some mind-melting this summer we have decided to go meta and remove the file. It now materializes for a second in your mind alone, as abstractions should. The gone. Less is more at its best. Unless you're hanging with the wrong crowd.
+
+### what's next in this sequence? 17, 19, 24, 26, 29, ?
+It can be represented as a number. Happy Canada Day!
 
 ### Is anything here serious ?
 Yes. And while some points might come across as absurd or idiotic to some, we hope you can see past the disabling language. We owe that to the decades we have spent working in the corporate enterprise world. But the intent is genuine. We want to do our part. We want to help.
