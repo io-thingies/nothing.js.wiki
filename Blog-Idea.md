@@ -1,7 +1,7 @@
 # The anatomy of an idea 
 (to be read in a Louie C.K. voice - since that can do justice to the most uninteresting stuff..)
 
-<img src="https://github.com/mostlyjs/nothing.js/raw/master/images/avocadoFeta.png" width="240" align="right" />
+<img src="https://github.com/mostlyjs/nothing.js/raw/master/images/avocadoFeta.png" width="320" align="right" />
 One day we had a strange idea coming to us. We were about to get into the shower (the funny world of the majestic plural!) and having just eaten an avocado and feta cheese sandwich (which wasn't that good but good enough for the demanding hunger of the hour, which really does not look that demanding now anymore) - so, having our selves moderately satisfied we were thinking about the meagre state of the web.
 
 Why would one has to go to such great pain and remember tens and hundreds of different interfaces to do things that are so similar in their intent? Why can't every forum just be like an old newsgroup ? And why every news site swaps the buttons around and tortures us with its quirky ideas of how we should participate in the dialog ? How do we even cope with that ? Why do we need 11 weather apps and 9 for taking notes ? Why can't they all go to Facebook ? And why don't we have a Facebook account ? All - hard questions.
