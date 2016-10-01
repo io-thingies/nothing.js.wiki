@@ -10,4 +10,4 @@
 > "If you try nothing you'll be succesfull every time. If not, deobtusification is known to help. Sometimes. Because **`nothing`**<sup>.js</sup> matters. Our point exactly ;)"
 
 ### "Some interesting bits but largely misplaced sarcasm"
-> Lost between the silly, unfocused bits of sarcasm lie a few diamonds in the rough. It is unfortunate the author(s?) didn't lose the naive post-modern-cheap-knock-off-extreme-wit-offender attitude in favour of a more serious analysis. In the end nothing is not a laughing matter. It's simply not funny.
+> Lost between the silly, unfocused bits of sarcasm lie a few diamonds in the rough. It is unfortunate the author(s?) didn't lose the naive post-modern-cheap-knock-off-extreme-wit-offender attitude in favour of a more serious analysis. In the end nothing.js is not a laughing matter. It's simply not funny.
