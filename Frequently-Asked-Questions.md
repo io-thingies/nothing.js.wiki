@@ -19,7 +19,7 @@ The startup time heavily depends on your network connection, state of the cache,
 The original file, while somewhat empty, was not totally empty of connotations or metadata footprint. So, after some mind-melting this summer we have decided to go meta and remove the file. It now materializes for a second in your mind alone, as abstractions should. The gone. Less is more at its best. Unless you're hanging with the wrong crowd.
 
 ### what's next in this sequence? 17, 19, 24, 26, 29, ?
-It can be represented as a number. Happy Canada Day!
+A number ?
 
 ### Is anything here serious ?
 Yes. And while some points might come across as absurd or idiotic to some, we hope you can see past the disabling language. We owe that to the decades we have spent working in the corporate enterprise world. But the intent is genuine. We want to do our part. We want to help.
