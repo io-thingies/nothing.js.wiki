@@ -1,6 +1,6 @@
 Welcome to the nothing.js wiki!
 
-"nothing does it better!"
+> "nothing does it better!"
 
 # Why nothing.js?
 
