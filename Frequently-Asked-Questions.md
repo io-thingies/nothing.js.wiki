@@ -32,7 +32,7 @@ Yes and no. We'd rather prefer the term Marketing if no other option is availabl
 
 "If a tree falls in a forest and no one is around to hear it, does it make a sound?"
 
-We think we know. If nothing else that's the one key fact we'd like you to take from here. And we want you to be prepared to hear it too, to the point where you can hear each single tree that falls in your head. And not just the ones you can imagine. All!
+We think we know. If nothing else, that's the one key fact we'd like you to take from here. And we want you to be prepared to hear it too, to the point where you can hear each single tree that falls in your head. And not just the ones you can imagine. But all!
 
 We're curious and eager to understand these problems and think about how to solve them and we're looking for like-minded people that are curious too. A club of sorts, for ideas. Without people. We also think it might be closer to the truth to say we're just expressing ourselves freely and uninhibited.
 
