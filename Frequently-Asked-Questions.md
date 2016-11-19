@@ -34,7 +34,7 @@ Yes and no. We'd rather prefer the term Marketing if no other option is availabl
 
 We think we know. If nothing else, that's the one key fact we'd like you to take from here. And we want you to be prepared to hear it too, to the point where you can hear each single tree that falls in your head. And not just the ones you can imagine. But all!
 
-We're curious and eager to understand these problems and think about how to solve them and we're looking for like-minded people that are curious too. A club of sorts, for ideas. Without people. We also think it might be closer to the truth to say we're just expressing ourselves freely and uninhibited.
+We're curious and eager to understand these problems and think about how to solve them and we're looking for like-minded people that are curious too. A club of sorts, for ideas. No people. We also think it might be closer to the truth to say we're just expressing ourselves freely and uninhibited.
 
 In all seriousness though, while we think the core of the topics we're trying to discuss here contains important ideas that are not receiving enough attention, we're also aware these are not solving the very serious problems the world has. Problems we wish we could address but let's face it - we're hardly the right people who can make a dent in solving sickness and misery in places less fortunate. Unfortunately. So instead our contribution to the world is **`nothing`**<sup>.js</sup>.
 
