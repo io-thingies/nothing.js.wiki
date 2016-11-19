@@ -13,10 +13,10 @@ But remember, we did **`nothing`**<sup>.js</sup> for you. So now you can do your
 # Add Some Control
 
 ## Data Binding
-Data-binding is an automatic way of updating the view whenever the model changes, as well as updating the model whenever the view changes. This is awesome because it eliminates DOM manipulation from the list of things you have to worry about.
+Data-binding is an automatic way of updating the view whenever the model changes, as well as updating the model whenever the view changes. This is awesome and cool because it eliminates DOM manipulation from the list of things you have to worry about. So go crazy! The problems this could create for you in non trivial situations is worth the trouble. You'll come out of it a different person.
 
 ## Controller
-Controllers are a fact of life we need to live with by now. We, here at **`nothing`**<sup>.js</sup> tend to like micro-controllers, which despite their sometimes bad name are doing a good job of keeping things simple when simple suffice. This is also driven by our dislike of everything too frameworky and the fact that we're not using controllers per se. Or micro-controllers.
+Controllers are a fact of life we need to live with by now. We, here at **`nothing`**<sup>.js</sup> tend to like micro-controllers (or pretend controllers), which despite their sometimes bad name are doing a good job of keeping things simple when simple suffice. This is also driven by our dislike of everything too frameworky and the fact that we're not using controllers per se. Or micro-controllers. (Best practices fun item #7)
 
 > Another aspect we pride ourselves with is the introduction of new terminology and requiring the developers to expose themselves (by keeping a wide open mind) to new ways of thinking about the world. Our extensive experience with design patterns has taught us that an old pattern by any other name can be way more exciting so we're working hard to find those new awesome designations and ways to change things that are now too outdated and not awesome enough.
 >
